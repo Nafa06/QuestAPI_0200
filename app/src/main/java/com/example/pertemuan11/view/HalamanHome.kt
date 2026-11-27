@@ -27,6 +27,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.pertemuan11.R
+import com.example.pertemuan11.modeldata.DataSiswa
 import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import com.example.pertemuan11.viewmodel.HomeViewModel
 import com.example.pertemuan11.viewmodel.PenyediaViewModel
@@ -121,4 +122,12 @@ fun ErrorScreen(retryAction: () -> Unit, modifier: Modifier = Modifier) {
             Text(stringResource(R.string.retry))
         }
     }
+}
+
+@Composable
+fun DaftarSiswa(
+    itemSiswa: List<DataSiswa>,
+    //edit 2.1: tambahkan parameter onSiswaClick
+    modifier: Modifier = Modifier
+) {
 }
