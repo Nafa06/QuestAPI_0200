@@ -1,5 +1,6 @@
 package com.example.pertemuan11.repositori
 
+import okhttp3.logging.HttpLoggingInterceptor
 
 interface ContainerApp {
     val repositoryDataSiswa: RepositoryDataSiswa
@@ -7,4 +8,8 @@ interface ContainerApp {
 
 class DefaultContainerApp : ContainerApp {
     private val baseurl = "http://10.0.2.2/umyTI/"
+
+    val logging = HttpLoggingInterceptor().apply {
+        level = HttpLoggingInterceptor.Level.BODY
+    }
 }
