@@ -36,3 +36,8 @@ class EntryViewModel(private val repositoryDataSiswa: RepositoryDataSiswa) : Vie
         }
     }
 }
+
+data class UIStateSiswa(
+    val detailSiswa: DetailSiswa = DetailSiswa(),
+    val isEntryValid: Boolean = false
+)
