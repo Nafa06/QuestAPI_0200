@@ -4,6 +4,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
+import com.example.pertemuan11.modeldata.DataSiswa
 import com.example.pertemuan11.repositori.RepositoryDataSiswa
 import retrofit2.Response
 
@@ -47,4 +48,11 @@ data class DetailSiswa(
     val nama: String = "",
     val alamat: String = "",
     val telpon: String = ""
+)
+
+fun DetailSiswa.toDataSiswa(): DataSiswa = DataSiswa(
+    id = id,
+    nama = nama,
+    alamat = alamat,
+    telpon = telpon
 )
