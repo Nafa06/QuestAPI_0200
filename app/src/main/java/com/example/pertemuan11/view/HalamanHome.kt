@@ -20,6 +20,7 @@ import com.example.pertemuan11.R
 import com.example.pertemuan11.uicontroller.route.DestinasiHome
 import com.example.pertemuan11.viewmodel.HomeViewModel
 import com.example.pertemuan11.viewmodel.PenyediaViewModel
+import com.example.pertemuan11.viewmodel.StatusUiSiswa
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -61,4 +62,13 @@ fun HomeScreen(
                 .fillMaxSize()
         )
     }
+}
+
+@Composable
+fun HomeBody(
+    statusUiSiswa: StatusUiSiswa,
+    //edit 2.3 tambahkan parameter onSiswaClick
+    retryAction: () -> Unit,
+    modifier: Modifier = Modifier
+) {
 }
