@@ -26,6 +26,7 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.pertemuan11.R
+import com.example.pertemuan11.modeldata.DataSiswa
 import com.example.pertemuan11.uicontroller.route.DestinasiDetail
 import com.example.pertemuan11.viewmodel.DetailViewModel
 import com.example.pertemuan11.viewmodel.PenyediaViewModel
@@ -120,4 +121,11 @@ private fun BodyDetailDataSiswa(
             )
         }
     }
+}
+
+@Composable
+fun DetailDataSiswa(
+    siswa: DataSiswa,
+    modifier: Modifier = Modifier
+) {
 }
